@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/Global.css" />
+    <title>COURS SIO WEB | GitHub</title>
+
+    <style>
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.6;
+      }
+
+      h1, h2, h3 {
+        color: #181717;
+      }
+
+      code {
+        background-color: #f3f3f3;
+        padding: 3px 6px;
+        border-radius: 5px;
+        font-family: monospace;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #f9f9f9;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f4f4f4;
+      }
+
+      ul {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- En-tête -->
+    <header>
+      <nav>
+        <div class="logo">Logo</div>
+        <div class="menu" id="menu">
+          <a href="../index.html">Accueil</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="php.html">PHP</a>
+          <a href="kotlin.html">Kotlin</a>
+          <a href="python.html">Python</a>
+          <a href="sql.html">SQL</a>
+          <a href="angular.html">Angular</a>
+          <a href="git.html">Git</a>
+          <a href="github.html" class="active">GitHub</a>
+          <a href="linux.html">Linux</a>
+          <a href="linux_command_line.html">Ligne de commande Linux</a>
+        </div>
+        <div class="burger" id="burger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+      <h1>Introduction à GitHub</h1>
+      <p>
+        <b>GitHub</b> est une plateforme en ligne de <b>gestion et d’hébergement de code source</b> basée sur <b>Git</b>.  
+        Elle permet aux développeurs de <b>collaborer</b>, <b>partager</b> et <b>versionner</b> leurs projets facilement.  
+        GitHub combine la puissance de Git avec une interface web conviviale et des outils de travail d’équipe.
+      </p>
+
+      <h2>GitHub vs Git</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Git</th>
+            <th>GitHub</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Outil local installé sur ton ordinateur</td>
+            <td>Plateforme en ligne basée sur Git</td>
+          </tr>
+          <tr>
+            <td>Gère les versions de ton projet</td>
+            <td>Héberge les dépôts et facilite la collaboration</td>
+          </tr>
+          <tr>
+            <td>Utilisé en ligne de commande</td>
+            <td>Dispose d’une interface graphique et d’API</td>
+          </tr>
+          <tr>
+            <td>Fonctionne hors ligne</td>
+            <td>Nécessite Internet pour la synchronisation</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Fonctionnalités principales de GitHub</h2>
+      <ul>
+        <li>📦 <b>Hébergement de dépôts</b> Git (publics et privés)</li>
+        <li>👥 <b>Collaboration</b> — plusieurs développeurs peuvent travailler ensemble</li>
+        <li>🧩 <b>Pull requests</b> — proposer et discuter des modifications de code</li>
+        <li>🐛 <b>Issues</b> — gestion des tâches, bugs et suggestions</li>
+        <li>📝 <b>README</b> — documentation du projet en Markdown</li>
+        <li>⚙️ <b>Actions GitHub</b> — automatisation (CI/CD, tests, déploiement…)</li>
+        <li>🔒 <b>Permissions et sécurité</b> — gestion fine des accès</li>
+      </ul>
+
+      <h2>Création d’un dépôt sur GitHub</h2>
+      <ol>
+        <li>Se connecter à <a href="https://github.com" target="_blank">github.com</a></li>
+        <li>Cliquer sur <b>“New Repository”</b></li>
+        <li>Donner un nom au dépôt (ex : <code>mon-projet</code>)</li>
+        <li>Choisir s’il sera <b>public</b> ou <b>privé</b></li>
+        <li>Ajouter un fichier <code>README.md</code> (optionnel mais recommandé)</li>
+        <li>Valider avec <b>Create Repository</b></li>
+      </ol>
+
+      <h2>Connexion entre Git et GitHub</h2>
+      <p>
+        Une fois ton dépôt GitHub créé, tu peux le lier à ton projet local :
+      </p>
+      <pre><code>git remote add origin https://github.com/ton-nom-utilisateur/mon-projet.git
+git branch -M main
+git push -u origin main
+</code></pre>
+
+      <h2>Commandes Git utiles avec GitHub</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Commande</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>git push</code></td>
+            <td>Envoie les modifications locales sur GitHub</td>
+          </tr>
+          <tr>
+            <td><code>git pull</code></td>
+            <td>Récupère les modifications depuis GitHub</td>
+          </tr>
+          <tr>
+            <td><code>git clone [url]</code></td>
+            <td>Clone un dépôt GitHub sur ton ordinateur</td>
+          </tr>
+          <tr>
+            <td><code>git remote -v</code></td>
+            <td>Vérifie l’adresse du dépôt GitHub associé</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Exemple d’un flux de travail GitHub (workflow)</h2>
+      <ol>
+        <li>Créer un dépôt sur GitHub</li>
+        <li>Cloner le dépôt sur ton ordinateur</li>
+        <li>Modifier les fichiers du projet</li>
+        <li>Faire <code>git add</code> et <code>git commit</code></li>
+        <li>Pousser les modifications avec <code>git push</code></li>
+        <li>Collaborer avec des <b>pull requests</b></li>
+      </ol>
+
+      <h2>En résumé</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Avantage</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>🌐 Hébergement centralisé</td>
+            <td>Stocke ton code en ligne et le rend accessible partout</td>
+          </tr>
+          <tr>
+            <td>🤝 Collaboration facile</td>
+            <td>Permet le travail d’équipe via les pull requests et issues</td>
+          </tr>
+          <tr>
+            <td>🧠 Gestion de projet</td>
+            <td>Suivi des tâches, bugs, documentation et automatisation</td>
+          </tr>
+          <tr>
+            <td>🔒 Sécurité</td>
+            <td>Contrôle d’accès, permissions et protection du code</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Conclusion</h2>
+      <p>
+        <b>GitHub</b> est bien plus qu’un simple espace de stockage :  
+        c’est un <b>véritable écosystème collaboratif</b> autour du code.  
+        Il facilite le travail en équipe, la gestion de versions et la publication de projets open source.  
+        Aujourd’hui, c’est une <b>plateforme incontournable</b> pour tous les développeurs.
+      </p>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <h2 style="color: rgb(255, 255, 255);">Contactez-nous</h2>
+      <form method="post" action="#">
+        <input type="text" name="username" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea name="message" rows="3" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p>&copy; 2025 COURS SIO WEB. Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

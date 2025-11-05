@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/Global.css" />
+    <title>COURS SIO WEB | Angular</title>
+
+    <style>
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.6;
+      }
+
+      h1, h2, h3 {
+        color: #d83b01;
+      }
+
+      code {
+        background-color: #f3f3f3;
+        padding: 3px 6px;
+        border-radius: 5px;
+        font-family: monospace;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #f9f9f9;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f4f4f4;
+      }
+
+      ul {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- En-tête -->
+    <header>
+      <nav>
+        <div class="logo">Logo</div>
+        <div class="menu" id="menu">
+          <a href="../index.html">Accueil</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="php.html">PHP</a>
+          <a href="kotlin.html">Kotlin</a>
+          <a href="python.html">Python</a>
+          <a href="sql.html">SQL</a>
+          <a href="angular.html" class="active">Angular</a>
+          <a href="git.html">Git</a>
+          <a href="github.html">GitHub</a>
+          <a href="linux.html">Linux</a>
+          <a href="linux_command_line.html">Ligne de commande Linux</a>
+        </div>
+        <div class="burger" id="burger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+      <h1>Introduction à Angular</h1>
+      <p>
+        <b>Angular</b> est un framework <b>open source</b> développé par <b>Google</b> pour créer des
+        <b>applications web dynamiques</b> et <b>performantes</b>.  
+        Il repose sur le langage <b>TypeScript</b> et permet de construire des
+        <b>applications à page unique (SPA)</b> modernes et réactives.
+      </p>
+
+      <h2>Pourquoi utiliser Angular ?</h2>
+      <ul>
+        <li>🧩 <b>Composants réutilisables</b> — chaque partie de l’application est indépendante</li>
+        <li>🔄 <b>Liaison de données</b> (data binding) — synchronisation automatique entre le modèle et la vue</li>
+        <li>🚀 <b>Performance élevée</b> — rendu optimisé côté client</li>
+        <li>🧠 <b>Architecture claire</b> — basée sur le modèle MVC</li>
+        <li>🌍 <b>Écosystème complet</b> — routage, formulaires, tests et bien plus</li>
+      </ul>
+
+      <h2>Historique rapide</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Version</th>
+            <th>Année</th>
+            <th>Particularité</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>AngularJS</td>
+            <td>2010</td>
+            <td>Basé sur JavaScript pur</td>
+          </tr>
+          <tr>
+            <td>Angular 2</td>
+            <td>2016</td>
+            <td>Réécriture complète en TypeScript</td>
+          </tr>
+          <tr>
+            <td>Angular 4 → 17</td>
+            <td>2017–2024</td>
+            <td>Optimisation, CLI, support moderne</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Structure d’un projet Angular</h2>
+      <ul>
+        <li><b>Modules</b> (<code>app.module.ts</code>) — regroupent les fonctionnalités</li>
+        <li><b>Composants</b> (<code>app.component.ts</code>) — gèrent l’affichage et la logique</li>
+        <li><b>Templates</b> — définissent le HTML rendu à l’écran</li>
+        <li><b>Services</b> — contiennent la logique métier</li>
+        <li><b>Routage</b> (<code>app-routing.module.ts</code>) — navigation entre les pages</li>
+      </ul>
+
+      <h2>Exemple de composant simple</h2>
+      <p><b>TypeScript :</b></p>
+      <pre><code>import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  title = 'Bonjour Angular !';
+}</code></pre>
+
+      <p><b>HTML :</b></p>
+      <pre><code>&lt;h1&gt;{{ title }}&lt;/h1&gt;
+&lt;p&gt;Bienvenue dans votre première application Angular 🚀&lt;/p&gt;
+</code></pre>
+
+      <h2>Installation rapide</h2>
+      <pre><code>npm install -g @angular/cli
+ng new mon-projet
+cd mon-projet
+ng serve
+</code></pre>
+
+      <p>Ensuite, ouvre ton navigateur sur <code>http://localhost:4200</code> 🚀</p>
+
+      <h2>En résumé</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Avantage</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>🧩 Modularité</td>
+            <td>Basé sur des composants réutilisables</td>
+          </tr>
+          <tr>
+            <td>⚡ Performance</td>
+            <td>Rendu rapide et optimisé</td>
+          </tr>
+          <tr>
+            <td>🧠 TypeScript</td>
+            <td>Langage typé et structuré</td>
+          </tr>
+          <tr>
+            <td>🌍 Écosystème complet</td>
+            <td>Routage, formulaires, tests, etc.</td>
+          </tr>
+          <tr>
+            <td>💪 Maintenu par Google</td>
+            <td>Fiabilité et communauté active</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Conclusion</h2>
+      <p>
+        <b>Angular</b> est un framework puissant et moderne, idéal pour construire des
+        applications web robustes.  
+        Sa structure modulaire, son intégration TypeScript et son écosystème complet en font un
+        outil incontournable pour les développeurs front-end.
+      </p>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <h2>Contactez-nous</h2>
+      <form method="post" action="#">
+        <input type="text" name="username" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea name="message" rows="3" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p>&copy; 2025 COURS SIO WEB. Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

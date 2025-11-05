@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/Global.css" />
+    <title>COURS SIO WEB | Linux</title>
+
+    <style>
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.6;
+      }
+
+      h1, h2, h3 {
+        color: #0078d7;
+      }
+
+      code {
+        background-color: #f3f3f3;
+        padding: 3px 6px;
+        border-radius: 5px;
+        font-family: monospace;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #f9f9f9;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f4f4f4;
+      }
+
+      ul, ol {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- En-tête -->
+    <header>
+      <nav>
+        <div class="logo">Logo</div>
+        <div class="menu" id="menu">
+          <a href="../index.html">Accueil</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="php.html">PHP</a>
+          <a href="kotlin.html">Kotlin</a>
+          <a href="python.html">Python</a>
+          <a href="sql.html">SQL</a>
+          <a href="angular.html">Angular</a>
+          <a href="git.html">Git</a>
+          <a href="github.html">GitHub</a>
+          <a href="linux.html" class="active">Linux</a>
+          <a href="linux_command_line.html">Ligne de commande Linux</a>
+        </div>
+        <div class="burger" id="burger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+      <h1>Introduction à Linux</h1>
+      <p>
+        <b>Linux</b> est un <b>système d’exploitation open source</b> créé en 1991 par <b>Linus Torvalds</b>.  
+        Il est utilisé sur une grande variété d’appareils : serveurs, ordinateurs, téléphones, objets connectés, et plus encore.
+      </p>
+
+      <h2>Qu’est-ce qu’un système d’exploitation ?</h2>
+      <p>
+        Un <b>système d’exploitation (OS)</b> est un logiciel qui fait le lien entre le matériel de l’ordinateur (processeur, mémoire, disque, etc.)
+        et les programmes que nous utilisons.
+      </p>
+
+      <h2>Les principales caractéristiques de Linux</h2>
+      <ul>
+        <li>💻 <b>Gratuit et open source</b> — le code source est librement accessible et modifiable.</li>
+        <li>🔒 <b>Sécurisé</b> — très peu de virus comparé à d’autres systèmes.</li>
+        <li>⚙️ <b>Stable et performant</b> — idéal pour les serveurs et environnements professionnels.</li>
+        <li>🧩 <b>Personnalisable</b> — chaque distribution peut être adaptée aux besoins de l’utilisateur.</li>
+        <li>🌍 <b>Communautaire</b> — une immense communauté de développeurs contribue à son amélioration.</li>
+      </ul>
+
+      <h2>Les principales distributions Linux</h2>
+      <p>Une <b>distribution</b> est une version de Linux adaptée à un usage particulier.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Distribution</th>
+            <th>Public cible</th>
+            <th>Particularités</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Ubuntu</b></td>
+            <td>Débutants / Bureautique</td>
+            <td>Interface graphique conviviale, très populaire</td>
+          </tr>
+          <tr>
+            <td><b>Debian</b></td>
+            <td>Serveurs / Avancés</td>
+            <td>Stabilité, fiabilité</td>
+          </tr>
+          <tr>
+            <td><b>Fedora</b></td>
+            <td>Développeurs</td>
+            <td>Version très à jour des logiciels</td>
+          </tr>
+          <tr>
+            <td><b>Arch Linux</b></td>
+            <td>Utilisateurs expérimentés</td>
+            <td>Très personnalisable, minimaliste</td>
+          </tr>
+          <tr>
+            <td><b>Kali Linux</b></td>
+            <td>Sécurité informatique</td>
+            <td>Outils intégrés pour le pentesting</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Fonctionnement de base</h2>
+      <p>
+        Linux se compose de plusieurs éléments :
+      </p>
+      <ul>
+        <li><b>Le noyau (kernel)</b> — cœur du système, gère les ressources matérielles.</li>
+        <li><b>Le shell</b> — interface en ligne de commande (ex : Bash).</li>
+        <li><b>Le système de fichiers</b> — organise les données dans des répertoires.</li>
+        <li><b>L’environnement graphique</b> — permet une utilisation visuelle (ex : GNOME, KDE).</li>
+      </ul>
+
+      <h2>Quelques commandes Linux essentielles</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Commande</th>
+            <th>Fonction</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>pwd</code></td>
+            <td>Affiche le chemin du répertoire courant</td>
+          </tr>
+          <tr>
+            <td><code>ls</code></td>
+            <td>Liste les fichiers et dossiers</td>
+          </tr>
+          <tr>
+            <td><code>cd [dossier]</code></td>
+            <td>Change de répertoire</td>
+          </tr>
+          <tr>
+            <td><code>mkdir [nom]</code></td>
+            <td>Crée un nouveau dossier</td>
+          </tr>
+          <tr>
+            <td><code>rm [fichier]</code></td>
+            <td>Supprime un fichier</td>
+          </tr>
+          <tr>
+            <td><code>cp [source] [destination]</code></td>
+            <td>Copie un fichier</td>
+          </tr>
+          <tr>
+            <td><code>mv [source] [destination]</code></td>
+            <td>Déplace ou renomme un fichier</td>
+          </tr>
+          <tr>
+            <td><code>sudo [commande]</code></td>
+            <td>Exécute une commande avec les droits administrateur</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Avantages de Linux</h2>
+      <ul>
+        <li>✅ Logiciel libre et gratuit</li>
+        <li>🔒 Très sécurisé</li>
+        <li>⚡ Rapide et léger</li>
+        <li>🌐 Parfait pour les serveurs, développeurs et administrateurs système</li>
+      </ul>
+
+      <h2>En résumé</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Aspect</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Type</td>
+            <td>Système d’exploitation open source</td>
+          </tr>
+          <tr>
+            <td>Créateur</td>
+            <td>Linus Torvalds (1991)</td>
+          </tr>
+          <tr>
+            <td>Utilisation</td>
+            <td>Serveurs, postes, mobiles, IoT</td>
+          </tr>
+          <tr>
+            <td>Licence</td>
+            <td>Gratuite (GNU GPL)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Conclusion</h2>
+      <p>
+        <b>Linux</b> est un pilier du monde informatique moderne.  
+        Sa stabilité, sa sécurité et sa flexibilité en font un choix privilégié
+        pour les développeurs, administrateurs systèmes et utilisateurs avancés.  
+        Que ce soit pour apprendre, coder ou héberger des services, Linux est un
+        outil incontournable.
+      </p>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <h2>Contactez-nous</h2>
+      <form method="post" action="#">
+        <input type="text" name="username" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea name="message" rows="3" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p>&copy; 2025 COURS SIO WEB. Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

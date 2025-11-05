@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/Global.css" />
+    <title>COURS SIO WEB | Git</title>
+
+    <style>
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.6;
+      }
+
+      h1, h2, h3 {
+        color: #f14e32;
+      }
+
+      code {
+        background-color: #f3f3f3;
+        padding: 3px 6px;
+        border-radius: 5px;
+        font-family: monospace;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #f9f9f9;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f4f4f4;
+      }
+
+      ul {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- En-tête -->
+    <header>
+      <nav>
+        <div class="logo">Logo</div>
+        <div class="menu" id="menu">
+          <a href="../index.html">Accueil</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="php.html">PHP</a>
+          <a href="kotlin.html">Kotlin</a>
+          <a href="python.html">Python</a>
+          <a href="sql.html">SQL</a>
+          <a href="angular.html">Angular</a>
+          <a href="git.html" class="active">Git</a>
+          <a href="github.html">GitHub</a>
+          <a href="linux.html">Linux</a>
+          <a href="linux_command_line.html">Ligne de commande Linux</a>
+        </div>
+        <div class="burger" id="burger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+      <h1>Introduction à Git</h1>
+      <p>
+        <b>Git</b> est un <b>système de gestion de versions</b> distribué créé par <b>Linus Torvalds</b> en 2005, 
+        le créateur de Linux.  
+        Il permet de suivre les modifications d’un projet dans le temps, de collaborer efficacement avec d’autres 
+        développeurs et de revenir à n’importe quelle version antérieure du code.
+      </p>
+
+      <h2>Pourquoi utiliser Git ?</h2>
+      <ul>
+        <li>📜 <b>Historique complet</b> de toutes les modifications</li>
+        <li>👥 <b>Travail collaboratif</b> facilité sur le même projet</li>
+        <li>🔄 <b>Branches</b> pour tester de nouvelles fonctionnalités sans casser le code principal</li>
+        <li>🧱 <b>Reproductibilité</b> — possibilité de revenir à n’importe quelle version stable</li>
+        <li>🌍 <b>Outil standard</b> utilisé dans presque tous les projets professionnels</li>
+      </ul>
+
+      <h2>Principaux concepts de Git</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Concept</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Dépôt (repository)</b></td>
+            <td>Contient tous les fichiers du projet et leur historique</td>
+          </tr>
+          <tr>
+            <td><b>Commit</b></td>
+            <td>Une “photo” du projet à un instant donné</td>
+          </tr>
+          <tr>
+            <td><b>Branche</b></td>
+            <td>Une ligne parallèle de développement</td>
+          </tr>
+          <tr>
+            <td><b>Merge</b></td>
+            <td>Fusionne une branche avec une autre</td>
+          </tr>
+          <tr>
+            <td><b>Clone</b></td>
+            <td>Copie un dépôt existant sur ton ordinateur</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Commandes Git essentielles</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Commande</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>git init</code></td>
+            <td>Initialise un nouveau dépôt Git</td>
+          </tr>
+          <tr>
+            <td><code>git clone [url]</code></td>
+            <td>Clone un dépôt distant</td>
+          </tr>
+          <tr>
+            <td><code>git status</code></td>
+            <td>Affiche les fichiers modifiés/non suivis</td>
+          </tr>
+          <tr>
+            <td><code>git add [fichier]</code></td>
+            <td>Ajoute un fichier à l’index (staging area)</td>
+          </tr>
+          <tr>
+            <td><code>git commit -m "message"</code></td>
+            <td>Valide les modifications dans l’historique</td>
+          </tr>
+          <tr>
+            <td><code>git push</code></td>
+            <td>Envoie les commits vers le dépôt distant (ex: GitHub)</td>
+          </tr>
+          <tr>
+            <td><code>git pull</code></td>
+            <td>Récupère et fusionne les changements distants</td>
+          </tr>
+          <tr>
+            <td><code>git branch</code></td>
+            <td>Liste les branches existantes</td>
+          </tr>
+          <tr>
+            <td><code>git checkout [branche]</code></td>
+            <td>Change de branche</td>
+          </tr>
+          <tr>
+            <td><code>git merge [branche]</code></td>
+            <td>Fusionne une branche dans la branche actuelle</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Cycle de vie d’un fichier Git</h2>
+      <ul>
+        <li><b>Untracked</b> → fichier non encore ajouté</li>
+        <li><b>Staged</b> → ajouté à l’index avec <code>git add</code></li>
+        <li><b>Committed</b> → sauvegardé dans l’historique</li>
+        <li><b>Pushed</b> → envoyé sur le dépôt distant (ex: GitHub)</li>
+      </ul>
+
+      <h2>En résumé</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Avantage</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>⚙️ Gestion des versions</td>
+            <td>Permet de suivre l’évolution du projet</td>
+          </tr>
+          <tr>
+            <td>🧩 Collaboration</td>
+            <td>Travail d’équipe facilité avec branches et merges</td>
+          </tr>
+          <tr>
+            <td>⏪ Historique complet</td>
+            <td>Chaque changement est enregistré et réversible</td>
+          </tr>
+          <tr>
+            <td>🌍 Intégration facile</td>
+            <td>Compatible avec GitHub, GitLab, Bitbucket...</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Conclusion</h2>
+      <p>
+        <b>Git</b> est un outil indispensable pour tout développeur moderne.  
+        Il permet de garder un code propre, organisé, et de collaborer efficacement avec d’autres.  
+        Associé à des plateformes comme <b>GitHub</b> ou <b>GitLab</b>, il devient la base du travail en équipe.
+      </p>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <h2>Contactez-nous</h2>
+      <form method="post" action="#">
+        <input type="text" name="username" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea name="message" rows="3" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p>&copy; 2025 COURS SIO WEB. Tous droits réservés.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/Global.css" />
+    <title>COURS SIO WEB | SQL</title>
+
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #f0f0f0;
+        font-weight: bold;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f9f9f9;
+      }
+
+      code {
+        background-color: #eee;
+        padding: 2px 5px;
+        border-radius: 3px;
+        font-family: monospace;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- En-tête de la page -->
+    <header>
+      <nav>
+        <div class="logo">Logo</div>
+        <div class="menu" id="menu">
+          <a href="../index.html">Accueil</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="javascript.html">JavaScript</a>
+          <a href="php.html">PHP</a>
+          <a href="kotlin.html">Kotlin</a>
+          <a href="python.html">Python</a>
+          <a href="sql.html">SQL</a>
+          <a href="angular.html">Angular</a>
+          <a href="git.html">Git</a>
+          <a href="github.html">GitHub</a>
+          <a href="linux.html">Linux</a>
+          <a href="linux_command_line.html">Ligne de commande Linux</a>
+        </div>
+        <div
+          class="burger"
+          id="burger"
+          aria-label="Menu"
+          aria-expanded="false"
+          role="button"
+          tabindex="0"
+        >
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+      <h1>Introduction au SQL (Structured Query Language)</h1>
+      <p>
+        SQL est un langage utilisé pour interagir avec des bases de données relationnelles. Il permet de stocker, manipuler et interroger des données.
+      </p>
+      <p>
+        Il permet d’interagir avec les données stockées dans une base (comme MySQL, PostgreSQL, SQLite ou SQL Server) en effectuant des opérations telles que la création, la lecture, la mise à jour et la suppression des informations.
+      </p>
+      <p>
+        SQL est un langage standardisé, compris par la plupart des systèmes de gestion de bases de données (SGBD).
+      </p>
+
+      <h1><b>À quoi sert SQL ?</b></h1>
+      <h2><u>SQL est utilisé pour :</u></h2>
+      <p>&rarr; Créer et structurer des bases de données et des tables</p>
+      <p>&rarr; Insérer, modifier ou supprimer des données</p>
+      <p>&rarr; Rechercher des informations précises</p>
+      <p>&rarr; Gérer les droits d’accès aux utilisateurs</p>
+      <p>&rarr; Lier plusieurs tables entre elles (relations)</p>
+
+      <h1><b>Les commandes de base</b></h1>
+      <h2>Voici les principales commandes SQL :</h2>
+
+      <!-- ✅ Ajout d’un tableau de commandes SQL -->
+      <table>
+        <thead>
+          <tr>
+            <th>Commande</th>
+            <th>Description</th>
+            <th>Exemple</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>SELECT</code></td>
+            <td>Sélectionne des données d’une table</td>
+            <td><code>SELECT * FROM utilisateurs;</code></td>
+          </tr>
+          <tr>
+            <td><code>INSERT INTO</code></td>
+            <td>Insère de nouvelles données</td>
+            <td><code>INSERT INTO clients (nom, ville) VALUES ('Alice', 'Paris');</code></td>
+          </tr>
+          <tr>
+            <td><code>UPDATE</code></td>
+            <td>Met à jour des données existantes</td>
+            <td><code>UPDATE produits SET prix = 19.99 WHERE id = 3;</code></td>
+          </tr>
+          <tr>
+            <td><code>DELETE</code></td>
+            <td>Supprime des enregistrements</td>
+            <td><code>DELETE FROM commandes WHERE id = 5;</code></td>
+          </tr>
+          <tr>
+            <td><code>CREATE TABLE</code></td>
+            <td>Crée une nouvelle table</td>
+            <td><code>CREATE TABLE clients (id INT, nom VARCHAR(50));</code></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2><b>Les clauses les plus utilisées</b></h2>
+      <ul>
+        <li><b>WHERE</b> → filtre les résultats</li>
+        <li><b>ORDER BY</b> → trie les résultats</li>
+        <li><b>GROUP BY</b> → regroupe les données</li>
+        <li><b>JOIN</b> → relie plusieurs tables</li>
+      </ul>
+
+      <h2>Avantages de SQL</h2>
+      <p>🧠 Langage simple à comprendre et logique</p>
+      <p>💾 Indispensable pour manipuler les données</p>
+      <p>🔗 Compatible avec la majorité des systèmes de gestion de bases de données</p>
+      <p>🚀 Utilisé dans presque toutes les applications web et métiers</p>
+
+      <h2><b>En résumé</b></h2>
+      <table border="1" cellspacing="0" cellpadding="8">
+        <thead>
+          <tr>
+            <th>Caractéristique</th>
+            <th>SQL</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Type de langage</td>
+            <td>Langage de requêtes pour bases de données</td>
+          </tr>
+          <tr>
+            <td>Signification</td>
+            <td>Structured Query Language</td>
+          </tr>
+          <tr>
+            <td>Utilisation principale</td>
+            <td>Gestion, manipulation et interrogation de données</td>
+          </tr>
+          <tr>
+            <td>Domaines d’usage</td>
+            <td>Web, data, business intelligence, logiciels de gestion</td>
+          </tr>
+          <tr>
+            <td>Avantage clé</td>
+            <td>Simplicité, universalité, puissance</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2><b>Conclusion</b></h2>
+      <p>
+        <b>SQL</b> est un langage <b>fondamental pour tout développeur ou analyste.</b>
+      </p>
+      <p>
+        Il permet de comprendre, d’explorer et de manipuler efficacement les données — une compétence essentielle dans le développement web, la data science et l’administration système.
+      </p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <h2>Contactez-nous</h2>
+      <form method="post" action="#">
+        <input type="text" name="username" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea name="message" rows="3" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p>&copy; 2025 COURS SIO WEB. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="../js/script.js"></script>
+  </body>
+</html>
